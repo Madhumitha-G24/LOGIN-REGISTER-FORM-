@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Register</h1>
+  <form id="registerForm">
+    <input type="text" name="username" placeholder="Username" required />
+    <input type="email" name="email" placeholder="Email" required />
+    <input type="password" name="password" placeholder="Password" required />
+    <select name="role">
+      <option value="student">Student</option>
+      <option value="faculty">Faculty</option>
+      <option value="Principal">Principal</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button type="submit">Register</button>
+    <button onclick="window.location.href='register.html'">Go to Register</button>
+  </form>
+  <pre id="output"></pre>
+  <script src="register.js"></script>
+</body>
+</html>
